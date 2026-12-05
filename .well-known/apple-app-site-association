@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["77D7RZ336R.com.gerhardziems.backgammon"],
+        "components": [ { "/": "/join*", "comment": "Game invitations" } ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Join a game · Nack &amp; Gammon</title><meta name="viewport" content="width=device-width, initial-scale=1">
+<style>body{font-family:-apple-system,system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 20px;color:#1d1d1f;line-height:1.55}
+h1{font-size:28px}.code{font-size:40px;letter-spacing:6px;font-weight:700;margin:24px 0}
+a.btn{display:inline-block;background:#0b3d2e;color:#fff;padding:14px 22px;border-radius:12px;text-decoration:none;font-weight:600}
+.small{color:#6e6e73;font-size:14px}</style></head><body>
+<h1>You're invited to a game of backgammon</h1>
+<p>If Nack &amp; Gammon is on this iPhone or iPad, tapping the invitation link opens the game directly. If you see this page instead, tap the button.</p>
+<div class="code" id="code"></div>
+<p><a class="btn" id="open" href="nackgammon://join">Open Nack &amp; Gammon</a></p>
+<p class="small">Or open the app, tap <b>Play over the internet</b>, then <b>Join with a code</b>, and type the code above.</p>
+<p class="small"><a href="/privacy.html">Privacy policy</a></p>
+<script>
+const c=(new URLSearchParams(location.search).get('code')||'').replace(/[^A-Za-z0-9]/g,'').toUpperCase().slice(0,12);
+document.getElementById('code').textContent=c.replace(/(.{3})/g,'$1 ').trim();
+if(c)document.getElementById('open').href='nackgammon://join?code='+c;
+</script></body></html>
